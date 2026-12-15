@@ -1,7 +1,7 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_postorder - goes through a binary tree using post-order traversal
+ * binary_tree_postorder - uses post-order traversal
  * @tree: root node of the tree to traverse
  * @func: function to call for each node
  *
