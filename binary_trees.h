@@ -33,7 +33,7 @@ typedef struct binary_tree_s heap_t;
  */
 typedef struct sorted_list_s
 {
-	binary_tree_t *node;
+	const binary_tree_t *node;
 	struct sorted_list_s *next;
 } sorted_list_t;
 
@@ -51,5 +51,7 @@ size_t binary_tree_leaves(const binary_tree_t *tree);
 int binary_tree_balance(const binary_tree_t *tree);
 int binary_tree_is_perfect(const binary_tree_t *tree);
 binary_tree_t *binary_tree_uncle(binary_tree_t *node);
-
+void binary_tree_inorder(const binary_tree_t *tree, void (*func)(int));
+sorted_list_t *create_tree_list(sorted_list_t **head, const binary_tree_t *root);
+sorted_list_t *add_node_inorder(sorted_list_t **head, const binary_tree_t *tree_node);
 #endif
