@@ -34,6 +34,9 @@ void binary_tree_inorder(const binary_tree_t *tree, void (*func)(int))
  */
 sorted_list_t *create_tree_list(sorted_list_t **head, const binary_tree_t *root)
 {
+	int i;
+
+	i = 0;
 	if (root == NULL)
 		return (NULL);
 	if (head == NULL)
@@ -41,6 +44,7 @@ sorted_list_t *create_tree_list(sorted_list_t **head, const binary_tree_t *root)
 		head = malloc(sizeof(sorted_list_t *));
 		if (head == NULL)
 			return (NULL);
+		i = 1;
 		*head = NULL;
 	}
 	if (root->left != NULL)
@@ -52,6 +56,8 @@ sorted_list_t *create_tree_list(sorted_list_t **head, const binary_tree_t *root)
 		create_tree_list(head, root->right);
 	}
 	add_node_inorder(head, root);
+	if (i == 1)
+		free(head);
 	return (*head);
 }
 
