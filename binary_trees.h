@@ -25,6 +25,18 @@ typedef struct binary_tree_s bst_t;
 typedef struct binary_tree_s avl_t;
 typedef struct binary_tree_s heap_t;
 
+/**
+ * struct sorted_list_s - Sorted linked list of nodes
+ *
+ * @node: The address of the node at this position in the list
+ * @next: The address of the next element in the list
+ */
+typedef struct sorted_list_s
+{
+	binary_tree_t *node;
+	struct sorted_list_s *next;
+} sorted_list_t;
+
 binary_tree_t *binary_tree_node(binary_tree_t *parent, int value);
 void binary_tree_print(const binary_tree_t *);
 binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value);
