@@ -12,9 +12,8 @@ const binary_tree_t *cur;
 int i = 0;
 
 if (!tree)
-return 0;
+return (0);
 
-cur = malloc(sizeof(binary_tree_t));
 cur = tree;
 
 while (cur->parent)
@@ -23,6 +22,5 @@ cur = cur->parent;
 i++;
 }
 
-i++;
 return (i);
 }
