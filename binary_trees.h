@@ -55,5 +55,7 @@ void binary_tree_inorder(const binary_tree_t *tree, void (*func)(int));
 sorted_list_t *create_tree_list(sorted_list_t **head, const binary_tree_t *root);
 sorted_list_t *add_node_inorder(sorted_list_t **head, const binary_tree_t *tree_node);
 size_t binary_tree_height(const binary_tree_t *tree);
+size_t binary_tree_size(const binary_tree_t *tree);
+size_t binary_tree_size(const binary_tree_t *tree);
 
 #endif
